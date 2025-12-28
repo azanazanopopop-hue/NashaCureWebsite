@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Toxicity Assessment - NASHA CURE</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['"Outfit"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: { 50: '#f0fdfa', 100: '#ccfbf1', 500: '#14b8a6', 600: '#0d9488', 900: '#134e4a' },
+                        secondary: { 500: '#6366f1', 600: '#4f46e5' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-800 antialiased bg-slate-50">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary-500 to-secondary-500 flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                        NC</div>
+                    <span
+                        class="font-heading font-bold text-2xl bg-clip-text text-transparent bg-gradient-to-r from-slate-800 to-slate-600">NASHA
+                        CURE</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="preview.html"
+                        class="text-slate-600 hover:text-primary-600 font-medium transition-colors">Home</a>
+                    <a href="benefits.html"
+                        class="text-slate-600 hover:text-primary-600 font-medium transition-colors">Benefits</a>
+                    <a href="effect.html"
+                        class="text-slate-600 hover:text-primary-600 font-medium transition-colors">Effects</a>
+                    <a href="research.html"
+                        class="text-slate-600 hover:text-primary-600 font-medium transition-colors">Research</a>
+                    <a href="toxicity.html" class="text-primary-600 font-semibold transition-colors">Toxicity Check</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-primary-600 font-semibold tracking-wide uppercase text-sm">Remote Diagnosis</span>
+                <h1 class="text-4xl md:text-5xl font-heading font-bold text-slate-900 mt-2">Online Toxicity Assessment
+                </h1>
+            </div>
+
+            <div class="bg-white rounded-3xl p-8 shadow-lg border border-slate-100">
+                <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+                    To start treatment, it is necessary to know the toxicity level of the addict. We use homeopathic
+                    drug energy transmission procedures to assess this remotely.
+                </p>
+
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center shrink-0 font-bold text-slate-900">
+                            1</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">By Smoking</h3>
+                            <p class="text-slate-600 mt-2">
+                                In this procedure, the person smokes while medicine is transmitted. If the taste of
+                                cigarette/tobacco diminishes, we confirm the potency. Ultimately, the patient gets no
+                                taste/flavour of the intoxicant, indicating the correct Detoxin potency.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center shrink-0 font-bold text-slate-900">
+                            2</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">By Olfaction (Smell)</h3>
+                            <p class="text-slate-600 mt-2">
+                                The person is asked to smell Alcohol while Detoxin is transmitted. As the smell
+                                diminishes and vanishes, we identify the correct potency required for oral
+                                administration.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="preview.html#contact"
+                        class="inline-block px-10 py-5 rounded-full bg-gradient-to-r from-slate-900 to-slate-800 text-white font-bold text-lg hover:shadow-2xl hover:scale-105 transition-all">
+                        Book Assessment Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-300 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 NASHA CURE. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
